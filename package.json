@@ -1,0 +1,15 @@
+{
+  "name": "rytikov-law",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Одностраничный сайт юридической практики Дмитрия Рытикова",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node --watch server.mjs",
+    "leads": "node scripts/leads.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
