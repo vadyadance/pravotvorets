@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Дмитрий Рытиков — юридическая практика
+   Правотворец — юридический консалтинг
    Одностраничный сайт. Без сборки и внешних зависимостей.
    ========================================================================== */
 
@@ -7,19 +7,19 @@
   --font-display: "Cormorant Garamond", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
   --font-body: "Golos Text", "Avenir Next", "Helvetica Neue", Arial, sans-serif;
 
-  --ink: #14231d;
-  --ink-2: #1b3027;
-  --ink-3: #253d32;
+  --ink: #13273f;
+  --ink-2: #1a3453;
+  --ink-3: #244566;
   --paper: #f2ede4;
   --paper-2: #faf7f2;
   --paper-3: #e9e2d6;
-  --text: #17251f;
-  --muted: #5f675f;
+  --text: #172a42;
+  --muted: #5d6572;
   --gold: #c39a5f;
   --gold-bright: #d8b57e;
   --gold-dark: #7d5a28;
-  --line: rgba(20, 35, 29, 0.14);
-  --line-strong: rgba(20, 35, 29, 0.24);
+  --line: rgba(19, 39, 63, 0.14);
+  --line-strong: rgba(19, 39, 63, 0.24);
   --line-light: rgba(247, 243, 235, 0.13);
   --error: #a33a2a;
   --radius: 2px;
@@ -224,19 +224,19 @@ textarea {
   background: var(--ink);
   border-color: var(--ink);
   color: #f7f3eb;
-  box-shadow: 0 14px 30px -18px rgba(20, 35, 29, 0.65);
+  box-shadow: 0 14px 30px -18px rgba(19, 39, 63, 0.65);
 }
 
 .btn--primary:hover {
   background: var(--ink-2);
   border-color: var(--ink-2);
-  box-shadow: 0 18px 34px -16px rgba(20, 35, 29, 0.55);
+  box-shadow: 0 18px 34px -16px rgba(19, 39, 63, 0.55);
   transform: translateY(-2px);
 }
 
 .btn--outline {
   padding: 13px 18px;
-  border-color: rgba(20, 35, 29, 0.26);
+  border-color: rgba(19, 39, 63, 0.26);
   background: transparent;
   color: var(--text);
   font-size: 13.5px;
@@ -331,7 +331,7 @@ textarea {
 .text-link--inline {
   display: inline;
   padding: 0;
-  border-bottom: 1px solid rgba(20, 35, 29, 0.38);
+  border-bottom: 1px solid rgba(19, 39, 63, 0.38);
   font-size: inherit;
   font-weight: 500;
   line-height: inherit;
@@ -359,7 +359,7 @@ textarea {
 
 .header.is-scrolled {
   background: #f4efe6;
-  box-shadow: 0 1px 0 rgba(20, 35, 29, 0.1);
+  box-shadow: 0 1px 0 rgba(19, 39, 63, 0.1);
 }
 
 .header.is-scrolled .header__inner {
@@ -379,20 +379,21 @@ textarea {
   width: 44px;
   height: 44px;
   flex: none;
-  border: 1px solid rgba(195, 154, 95, 0.55);
+  padding: 4px;
   border-radius: var(--radius);
-  background: var(--ink);
-  color: var(--gold-bright);
 }
 
-.logo__mark svg {
-  width: 26px;
-  height: 26px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.55;
-  stroke-linecap: round;
-  stroke-linejoin: round;
+.logo__mark picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.logo__mark img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
 
 .logo__text {
@@ -430,8 +431,7 @@ textarea {
 }
 
 .logo--light .logo__mark {
-  border-color: rgba(215, 179, 124, 0.4);
-  background: rgba(255, 255, 255, 0.04);
+  background: #f7f3eb;
 }
 
 .header__nav {
@@ -484,7 +484,7 @@ textarea {
   width: 46px;
   height: 46px;
   flex: none;
-  border: 1px solid rgba(20, 35, 29, 0.22);
+  border: 1px solid rgba(19, 39, 63, 0.22);
   border-radius: var(--radius);
 }
 
@@ -514,7 +514,7 @@ textarea {
 .mobile-nav__backdrop {
   position: absolute;
   inset: 0;
-  background: rgba(9, 17, 13, 0.62);
+  background: rgba(11, 25, 41, 0.62);
   opacity: 0;
   transition: opacity 0.4s;
   -webkit-backdrop-filter: blur(4px);
@@ -808,7 +808,7 @@ textarea {
 .hero__lead {
   max-width: 540px;
   margin-bottom: 36px;
-  color: #4c5851;
+  color: #4c5a6e;
   font-size: 17.5px;
   line-height: 1.68;
 }
@@ -837,15 +837,15 @@ textarea {
   flex: none;
   margin-top: 6px;
   border-radius: 50%;
-  background: #4f8a63;
-  box-shadow: 0 0 0 4px rgba(79, 138, 99, 0.14);
+  background: #13273F;
+  box-shadow: 0 0 0 4px rgba(19, 39, 63, 0.14);
 }
 
 .status-dot::after {
   content: "";
   position: absolute;
   inset: -4px;
-  border: 1px solid rgba(79, 138, 99, 0.45);
+  border: 1px solid rgba(19, 39, 63, 0.45);
   border-radius: 50%;
   animation: status-pulse 2.6s ease-out infinite;
 }
@@ -857,6 +857,58 @@ textarea {
   width: 100%;
   max-width: 520px;
   padding-bottom: 64px;
+}
+
+.hero__logo {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  margin-left: auto;
+  aspect-ratio: 1 / 1;
+  filter: drop-shadow(0 24px 36px rgba(13, 27, 46, 0.16));
+}
+
+.hero__logo img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.hero__logo-arm {
+  will-change: transform;
+}
+
+.hero__logo-arm--left {
+  transform-origin: 39.0625% 25.3906%;
+  animation: arm-raise-left 4s ease-in-out infinite;
+}
+
+.hero__logo-arm--right {
+  transform-origin: 60.9375% 25.3906%;
+  animation: arm-raise-right 4s ease-in-out infinite;
+}
+
+@keyframes arm-raise-left {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(5deg);
+  }
+}
+
+@keyframes arm-raise-right {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(-5deg);
+  }
 }
 
 .hero__panel {
@@ -872,8 +924,8 @@ textarea {
   padding: 70px 26px 34px;
   overflow: hidden;
   border-radius: 230px 230px 4px 4px;
-  background: radial-gradient(90% 65% at 50% 12%, #284237 0%, #182b23 48%, #101c17 100%);
-  box-shadow: 0 40px 80px -30px rgba(16, 28, 23, 0.55), inset 0 0 0 1px rgba(255, 255, 255, 0.06);
+  background: radial-gradient(90% 65% at 50% 12%, #244a70 0%, #162b45 48%, #0c1a2c 100%);
+  box-shadow: 0 40px 80px -30px rgba(13, 27, 46, 0.55), inset 0 0 0 1px rgba(255, 255, 255, 0.06);
   color: var(--gold-bright);
 }
 
@@ -963,10 +1015,10 @@ textarea {
   align-items: center;
   gap: 13px;
   padding: 15px 20px 15px 15px;
-  border: 1px solid rgba(20, 35, 29, 0.1);
+  border: 1px solid rgba(19, 39, 63, 0.1);
   border-radius: var(--radius);
   background: #fbf8f2;
-  box-shadow: 0 22px 48px -14px rgba(20, 35, 29, 0.28);
+  box-shadow: 0 22px 48px -14px rgba(19, 39, 63, 0.28);
 }
 
 .hero__note-icon {
@@ -1016,7 +1068,7 @@ textarea {
   z-index: 4;
   width: 136px;
   height: 136px;
-  filter: drop-shadow(0 14px 22px rgba(20, 35, 29, 0.22));
+  filter: drop-shadow(0 14px 22px rgba(19, 39, 63, 0.22));
   transform: rotate(-9deg);
 }
 
@@ -1196,10 +1248,10 @@ textarea {
 
 .service-card__tags li {
   padding: 7px 11px;
-  border: 1px solid rgba(20, 35, 29, 0.14);
+  border: 1px solid rgba(19, 39, 63, 0.14);
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.45);
-  color: #44524b;
+  color: #44536a;
   font-size: 12px;
   line-height: 1.2;
 }
@@ -1211,7 +1263,7 @@ textarea {
   gap: 9px;
   margin-top: auto;
   padding: 4px 0;
-  border-bottom: 1px solid rgba(20, 35, 29, 0.3);
+  border-bottom: 1px solid rgba(19, 39, 63, 0.3);
   color: var(--ink);
   font-size: 13.5px;
   font-weight: 500;
@@ -1235,11 +1287,11 @@ textarea {
 }
 
 .service-card--dark {
-  background: radial-gradient(120% 120% at 85% 0%, #253d32 0%, #16271f 60%);
+  background: radial-gradient(120% 120% at 85% 0%, #244566 0%, #101f33 60%);
 }
 
 .service-card--dark:hover {
-  background: radial-gradient(120% 120% at 85% 0%, #2a4438 0%, #192c23 60%);
+  background: radial-gradient(120% 120% at 85% 0%, #2a4d73 0%, #14283f 60%);
 }
 
 .service-card--dark .service-card__icon {
@@ -1311,7 +1363,7 @@ textarea {
 
 /* Подход ----------------------------------------------------------------- */
 .approach {
-  background: radial-gradient(60% 70% at 92% 0%, rgba(195, 154, 95, 0.15), transparent 55%), linear-gradient(165deg, #16271f 0%, #111e18 100%);
+  background: radial-gradient(60% 70% at 92% 0%, rgba(195, 154, 95, 0.15), transparent 55%), linear-gradient(165deg, #101f33 0%, #0b1625 100%);
 }
 
 .approach::before {
@@ -1522,8 +1574,8 @@ textarea {
 }
 
 .case-card:hover {
-  border-color: rgba(20, 35, 29, 0.26);
-  box-shadow: 0 26px 50px -26px rgba(20, 35, 29, 0.3);
+  border-color: rgba(19, 39, 63, 0.26);
+  box-shadow: 0 26px 50px -26px rgba(19, 39, 63, 0.3);
   transform: translateY(-6px);
 }
 
@@ -1623,7 +1675,7 @@ textarea {
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: rgba(242, 237, 228, 0.55);
-  color: #44524b;
+  color: #44536a;
   font-size: 11.5px;
   line-height: 1.2;
 }
@@ -1725,7 +1777,7 @@ textarea {
   width: 34px;
   height: 34px;
   flex: none;
-  border: 1px solid rgba(20, 35, 29, 0.2);
+  border: 1px solid rgba(19, 39, 63, 0.2);
   border-radius: 50%;
   transition: background-color 0.3s, border-color 0.3s, color 0.3s;
 }
@@ -1788,7 +1840,7 @@ textarea {
   position: relative;
   overflow: hidden;
   padding: clamp(78px, 9.5vw, 132px) 0;
-  background: radial-gradient(60% 85% at 8% 0%, rgba(195, 154, 95, 0.17), transparent 58%), linear-gradient(155deg, #172a21 0%, #101c17 100%);
+  background: radial-gradient(60% 85% at 8% 0%, rgba(195, 154, 95, 0.17), transparent 58%), linear-gradient(155deg, #13273f 0%, #0c1a2c 100%);
   color: #f7f3eb;
 }
 
@@ -2029,7 +2081,7 @@ a.contact-list__value:hover {
   width: 100%;
   height: 52px;
   padding: 0 14px;
-  border: 1px solid rgba(20, 35, 29, 0.2);
+  border: 1px solid rgba(19, 39, 63, 0.2);
   border-radius: var(--radius);
   background: #fff;
   color: var(--ink);
@@ -2039,12 +2091,12 @@ a.contact-list__value:hover {
 }
 
 .field__control::placeholder {
-  color: #9a9e98;
+  color: #989ea8;
   opacity: 1;
 }
 
 .field__control:hover {
-  border-color: rgba(20, 35, 29, 0.38);
+  border-color: rgba(19, 39, 63, 0.38);
 }
 
 .field__control:focus {
@@ -2096,7 +2148,7 @@ a.contact-list__value:hover {
 }
 
 .field__select select.is-empty {
-  color: #8b9089;
+  color: #8b92a0;
 }
 
 .field__select select option {
@@ -2110,7 +2162,7 @@ a.contact-list__value:hover {
   padding: 0 3px;
   border-radius: 2px;
   background: rgba(255, 255, 255, 0.88);
-  color: #8a8f88;
+  color: #8a92a0;
   font-size: 11px;
   line-height: 1.3;
   pointer-events: none;
@@ -2166,7 +2218,7 @@ a.contact-list__value:hover {
   height: 20px;
   flex: none;
   margin-top: 1px;
-  border: 1px solid rgba(20, 35, 29, 0.35);
+  border: 1px solid rgba(19, 39, 63, 0.35);
   border-radius: var(--radius);
   background: #fff;
   transition: background-color 0.2s, border-color 0.2s;
@@ -2262,7 +2314,7 @@ a.contact-list__value:hover {
   content: "";
   width: 15px;
   height: 15px;
-  border: 2px solid rgba(20, 35, 29, 0.3);
+  border: 2px solid rgba(19, 39, 63, 0.3);
   border-top-color: var(--ink);
   border-radius: 50%;
   animation: spin 0.8s linear infinite;
@@ -2374,7 +2426,7 @@ a.contact-list__value:hover {
   z-index: 1;
   padding: clamp(48px, 6vw, 72px) 0 26px;
   border-top: 1px solid rgba(255, 255, 255, 0.06);
-  background: #0d1813;
+  background: #0b1625;
   color: rgba(247, 243, 235, 0.62);
 }
 
@@ -2491,7 +2543,7 @@ a.contact-list__value:hover {
 }
 
 .modal::backdrop {
-  background: rgba(8, 15, 12, 0.72);
+  background: rgba(10, 21, 36, 0.72);
   -webkit-backdrop-filter: blur(5px);
   backdrop-filter: blur(5px);
 }
@@ -2580,7 +2632,7 @@ a.contact-list__value:hover {
 .modal__body a {
   color: var(--ink);
   text-decoration: underline;
-  text-decoration-color: rgba(20, 35, 29, 0.4);
+  text-decoration-color: rgba(19, 39, 63, 0.4);
   text-underline-offset: 3px;
 }
 
@@ -2749,6 +2801,11 @@ a.contact-list__value:hover {
     padding-bottom: 68px;
   }
 
+  .hero__logo {
+    max-width: 430px;
+    margin: 0 auto;
+  }
+
   .hero__panel {
     max-width: 430px;
     height: 530px;
@@ -2855,11 +2912,7 @@ a.contact-list__value:hover {
   .logo__mark {
     width: 40px;
     height: 40px;
-  }
-
-  .logo__mark svg {
-    width: 23px;
-    height: 23px;
+    padding: 3px;
   }
 
   .logo__name {

@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Дмитрий Рытиков — юрист по арбитражным, семейным и наследственным спорам</title>
-  <meta name="description" content="Дмитрий Рытиков — юрист по арбитражным, корпоративным, семейным и наследственным спорам. Первичная консультация 30 минут — бесплатно. Москва и онлайн по всей России.">
-  <meta name="theme-color" content="#14231D">
+  <title>Дмитрий Михайлович Рытиков — юрист по арбитражным, семейным и наследственным спорам</title>
+  <meta name="description" content="Дмитрий Михайлович Рытиков — юрист по арбитражным, корпоративным, семейным и наследственным спорам. Первичная консультация 30 минут — бесплатно. Очно и онлайн по всей России.">
+  <meta name="theme-color" content="#13273F">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
-  <meta property="og:title" content="Дмитрий Рытиков — юридическая практика">
-  <meta property="og:description" content="Защищаю то, что для вас важно: бизнес, активы, семью и наследство. Первичная консультация — бесплатно.">
+  <meta property="og:title" content="Дмитрий Михайлович Рытиков — юридическая практика">
+  <meta property="og:description" content="Защищаем то, что для вас важно: бизнес, активы, семью и наследство. Первичная консультация — бесплатно.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -32,6 +32,12 @@
     <symbol id="icon-building" viewBox="0 0 24 24">
       <path d="M3 21h18M5 21V8l7-4 7 4v13M9.5 21v-4.5h5V21M9 11h1M14 11h1M9 14.5h1M14 14.5h1"/>
     </symbol>
+    <symbol id="icon-contract" viewBox="0 0 24 24">
+      <path d="M7 3h7l5 5v13H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/>
+      <path d="M14 3v5h5"/>
+      <path d="M8 12h7M8 15h4"/>
+      <path d="M9 18.5c1.5-2 2.5 1 4-.7 1-1.1 1.8-1 3-.3"/>
+    </symbol>
     <symbol id="icon-rings" viewBox="0 0 24 24">
       <circle cx="9" cy="12" r="4.6"/>
       <circle cx="15" cy="12" r="4.6"/>
@@ -44,6 +50,13 @@
     </symbol>
     <symbol id="icon-landmark" viewBox="0 0 24 24">
       <path d="M3 21h18M4 18h16M5 18V10M9.5 18V10M14.5 18V10M19 18V10M3 10l9-6 9 6H3Z"/>
+    </symbol>
+    <symbol id="icon-car" viewBox="0 0 24 24">
+      <path d="M5 11.5 6.7 7a2 2 0 0 1 1.9-1.3h6.8A2 2 0 0 1 17.3 7L19 11.5"/>
+      <path d="M3 15v-1.2c0-.7.4-1.3 1-1.6l1-.7h14l1 .7c.6.3 1 .9 1 1.6V15a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1Z"/>
+      <circle cx="7" cy="16.7" r="1.7"/>
+      <circle cx="17" cy="16.7" r="1.7"/>
+      <path d="M8.7 16.7h6.6"/>
     </symbol>
     <symbol id="icon-phone" viewBox="0 0 24 24">
       <path d="M6.6 3.5h3l1.5 4-2 1.5a12.4 12.4 0 0 0 5.9 5.9l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.6 16.6 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/>
@@ -83,20 +96,23 @@
   <!-- Шапка -->
   <header class="header" id="header">
     <div class="container header__inner">
-      <a class="logo" href="#top" aria-label="Дмитрий Рытиков — на главную">
+      <a class="logo" href="#top" aria-label="Правотворец — на главную">
         <span class="logo__mark" aria-hidden="true">
-          <svg viewBox="0 0 44 44"><use href="#icon-scales"/></svg>
+          <picture>
+            <source srcset="assets/images/pravotvorets-logo.webp" type="image/webp">
+            <img src="assets/images/pravotvorets-logo.jpeg" alt="" width="44" height="44">
+          </picture>
         </span>
         <span class="logo__text">
-          <span class="logo__name">Дмитрий Рытиков</span>
-          <span class="logo__sub">юридическая практика</span>
+          <span class="logo__name">Правотворец</span>
+          <span class="logo__sub">Юридический консалтинг</span>
         </span>
       </a>
 
       <nav class="header__nav" aria-label="Основная навигация">
         <a href="#services" class="header__link">Услуги</a>
         <a href="#approach" class="header__link">Подход</a>
-        <a href="#cases" class="header__link">Кейсы</a>
+        <a href="#cases" class="header__link">Дела</a>
         <a href="#faq" class="header__link">Вопросы</a>
         <a href="#contact" class="header__link">Контакты</a>
       </nav>
@@ -118,8 +134,8 @@
     <nav class="mobile-nav__panel" aria-label="Мобильная навигация">
       <div class="mobile-nav__head">
         <span class="logo__text">
-          <span class="logo__name">Дмитрий Рытиков</span>
-          <span class="logo__sub">юридическая практика</span>
+          <span class="logo__name">Правотворец</span>
+          <span class="logo__sub">Юридический консалтинг</span>
         </span>
         <button class="mobile-nav__close" type="button" aria-label="Закрыть меню" data-nav-close>
           <svg class="icon" aria-hidden="true"><use href="#icon-close"/></svg>
@@ -128,13 +144,13 @@
       <ul class="mobile-nav__list">
         <li><a href="#services" data-nav-link><span>01</span>Услуги</a></li>
         <li><a href="#approach" data-nav-link><span>02</span>Подход</a></li>
-        <li><a href="#cases" data-nav-link><span>03</span>Кейсы</a></li>
+        <li><a href="#cases" data-nav-link><span>03</span>Дела</a></li>
         <li><a href="#faq" data-nav-link><span>04</span>Вопросы</a></li>
         <li><a href="#contact" data-nav-link><span>05</span>Контакты</a></li>
       </ul>
       <div class="mobile-nav__foot">
-        <a class="mobile-nav__phone" href="tel:+79991234567">+7 (999) 123-45-67</a>
-        <a class="mobile-nav__mail" href="mailto:hello@rytikov.law">hello@rytikov.law</a>
+        <a class="mobile-nav__phone" href="tel:+79518229180">8 (951) 822-91-80</a>
+        <a class="mobile-nav__mail" href="mailto:pravo.rnd.ed@yandex.ru">pravo.rnd.ed@yandex.ru</a>
         <a href="#contact" class="btn btn--gold" data-nav-link>
           Бесплатная консультация
           <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg>
@@ -153,13 +169,13 @@
           <div class="hero__content">
             <p class="hero__eyebrow reveal">
               <span class="hero__eyebrow-line" aria-hidden="true"></span>
-              Частная практика · Москва и онлайн
+              ЮРИДИЧЕСКИЙ КОНСАЛТИНГ
             </p>
             <h1 class="hero__title reveal" id="hero-title" style="--delay: 80ms">
-              Защищаю то,<br>что для вас<br><em>важно.</em>
+              Защищаем то,<br>что для вас<br><em>важно.</em>
             </h1>
             <p class="hero__lead reveal" style="--delay: 160ms">
-              Дмитрий Рытиков — юрист по гражданским, арбитражным и семейным спорам. Помогаю бизнесу и людям проходить сложные ситуации без лишних потерь: спокойно, расчётливо и с сильной позицией.
+              «Правотворец» — команда юристов по гражданским, арбитражным и семейным спорам. Помогаем бизнесу и людям проходить сложные ситуации без лишних потерь: спокойно, расчётливо и с сильной позицией.
             </p>
             <div class="hero__actions reveal" style="--delay: 240ms">
               <a href="#contact" class="btn btn--primary btn--lg">
@@ -175,53 +191,15 @@
             </div>
             <p class="hero__status reveal" style="--delay: 300ms">
               <span class="status-dot" aria-hidden="true"></span>
-              Принимаю новые обращения · отвечаю в течение рабочего дня
+              Принимаем новые обращения · отвечаем в течение рабочего дня
             </p>
           </div>
 
           <div class="hero__visual reveal" style="--delay: 200ms" aria-hidden="true">
-            <div class="hero__panel">
-              <div class="hero__panel-top">
-                <span>Частная практика</span>
-              </div>
-              <svg class="hero__scales" viewBox="0 0 460 470" fill="none">
-                <circle cx="230" cy="228" r="188" stroke="currentColor" stroke-opacity=".16"/>
-                <circle cx="230" cy="228" r="148" stroke="currentColor" stroke-opacity=".1" stroke-dasharray="2 7"/>
-                <g stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-                  <!-- стойка и основание -->
-                  <path d="M230 92v296"/>
-                  <path d="M148 404h164M172 388h116M198 388h64"/>
-                  <path d="M230 74c9.5 0 17 7.5 17 17s-7.5 17-17 17-17-7.5-17-17 7.5-17 17-17Z"/>
-                  <circle cx="230" cy="91" r="4.5" fill="currentColor" fill-opacity=".7"/>
-                  <!-- перекладина -->
-                  <path d="M104 134h252"/>
-                  <circle cx="104" cy="134" r="5.5" fill="currentColor" fill-opacity=".8"/>
-                  <circle cx="356" cy="134" r="5.5" fill="currentColor" fill-opacity=".8"/>
-                  <path d="M230 118c12 0 21 8 21 19s-9 19-21 19-21-8-21-19 9-19 21-19Z" fill="#14231D"/>
-                  <!-- левая чаша -->
-                  <path d="M110 138 72 254M110 138l38 116"/>
-                  <path d="M54 256h112"/>
-                  <path d="M54 256c4 36 25 56 56 56s52-20 56-56"/>
-                  <path d="M54 256c0 8-5 14-12 16M166 256c0 8 5 14 12 16"/>
-                  <!-- правая чаша -->
-                  <path d="M350 138 312 254M350 138l38 116"/>
-                  <path d="M294 256h112"/>
-                  <path d="M294 256c4 36 25 56 56 56s52-20 56-56"/>
-                  <path d="M294 256c0 8-5 14-12 16M406 256c0 8 5 14 12 16"/>
-                  <!-- декоративные детали -->
-                  <path d="M186 310h88M202 324h56" stroke-opacity=".5"/>
-                </g>
-                <g fill="currentColor">
-                  <circle cx="230" cy="228" r="3"/>
-                  <path d="m230 24 3.2 11.8L245 39l-11.8 3.2L230 54l-3.2-11.8L215 39l11.8-3.2L230 24Z" fill-opacity=".7"/>
-                  <circle cx="392" cy="92" r="2.6" fill-opacity=".6"/>
-                  <circle cx="58" cy="332" r="2.6" fill-opacity=".6"/>
-                  <circle cx="398" cy="340" r="2" fill-opacity=".45"/>
-                </g>
-              </svg>
-              <div class="hero__panel-bottom">
-                <span>Стратегия</span><i></i><span>Защита</span><i></i><span>Результат</span>
-              </div>
+            <div class="hero__logo">
+              <img class="hero__logo-body" src="assets/images/pravotvorets-logo-body.png" alt="" width="512" height="512">
+              <img class="hero__logo-arm hero__logo-arm--left" src="assets/images/pravotvorets-logo-arm-left.png" alt="" width="512" height="512">
+              <img class="hero__logo-arm hero__logo-arm--right" src="assets/images/pravotvorets-logo-arm-right.png" alt="" width="512" height="512">
             </div>
 
             <div class="hero__note">
@@ -232,21 +210,6 @@
                 <strong>Первая консультация</strong>
                 <span>30 минут · бесплатно</span>
               </span>
-            </div>
-
-            <div class="hero__seal">
-              <svg class="hero__seal-ring" viewBox="0 0 140 140">
-                <defs>
-                  <path id="seal-path" d="M70,70 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0"/>
-                </defs>
-                <circle cx="70" cy="70" r="68" fill="#C7A064"/>
-                <circle cx="70" cy="70" r="63" fill="none" stroke="#14231D" stroke-opacity=".32"/>
-                <circle cx="70" cy="70" r="41" fill="none" stroke="#14231D" stroke-opacity=".3"/>
-                <text>
-                  <textPath href="#seal-path" startOffset="0" textLength="322" lengthAdjust="spacing">ДМИТРИЙ РЫТИКОВ · ЮРИСТ · МОСКВА · </textPath>
-                </text>
-              </svg>
-              <span class="hero__seal-mark">ДР</span>
             </div>
           </div>
         </div>
@@ -278,9 +241,9 @@
         <div class="section-head">
           <p class="section-tag reveal"><span>01</span><i aria-hidden="true"></i>Направления</p>
           <div class="section-head__row">
-            <h2 class="section-title reveal" id="services-title">Берусь за задачи, где нужна <em>точность</em></h2>
+            <h2 class="section-title reveal" id="services-title">Беремся за задачи, где нужен <em>результат</em></h2>
             <p class="section-lead reveal" style="--delay: 100ms">
-              Шесть направлений, в которых я работаю каждый день. Если ситуации нет в списке — опишите её, и я честно скажу, смогу ли помочь.
+              Шесть направлений, в которых мы работаем каждый день. Если ситуации нет в списке — опишите её, и мы честно скажем, сможем ли помочь.
             </p>
           </div>
         </div>
@@ -292,7 +255,7 @@
               <span class="service-card__num">01</span>
             </div>
             <h3 class="service-card__title">Арбитражные споры</h3>
-            <p class="service-card__text">Взыскиваю задолженность, защищаю в договорных конфликтах и оспариваю сделки. Веду дело от претензии до исполнительного производства.</p>
+            <p class="service-card__text">Взыскиваем задолженность, защищаем в договорных конфликтах и оспариваем сделки. Ведем дело от претензии до исполнительного производства.</p>
             <ul class="service-card__tags">
               <li>Взыскание долгов</li>
               <li>Договорные споры</li>
@@ -310,7 +273,7 @@
               <span class="service-card__num">02</span>
             </div>
             <h3 class="service-card__title">Банкротство и защита бизнеса</h3>
-            <p class="service-card__text">Сопровождаю банкротство компаний, защищаю директоров и владельцев от субсидиарной ответственности и корпоративных конфликтов.</p>
+            <p class="service-card__text">Сопровождаем банкротство компаний, защищаем директоров и владельцев от субсидиарной ответственности и корпоративных конфликтов.</p>
             <ul class="service-card__tags">
               <li>Банкротство</li>
               <li>Субсидиарная ответственность</li>
@@ -324,15 +287,15 @@
 
           <article class="service-card">
             <div class="service-card__top">
-              <span class="service-card__icon"><svg class="icon" aria-hidden="true"><use href="#icon-building"/></svg></span>
+              <span class="service-card__icon"><svg class="icon" aria-hidden="true"><use href="#icon-contract"/></svg></span>
               <span class="service-card__num">03</span>
             </div>
-            <h3 class="service-card__title">Недвижимость и сделки</h3>
-            <p class="service-card__text">Проверяю объект и историю прав, структурирую расчёты и сопровождаю сделку. Защищаю собственников в спорах с застройщиками и соседями.</p>
+            <h3 class="service-card__title">Договоры</h3>
+            <p class="service-card__text">Составляем договоры и проводим их юридический анализ. Помогаем урегулировать спор по договору.</p>
             <ul class="service-card__tags">
-              <li>Проверка объекта</li>
+              <li>Проверка договора</li>
               <li>Сопровождение сделки</li>
-              <li>Споры с застройщиком</li>
+              <li>Споры с контрагентом</li>
             </ul>
             <button class="service-card__link" type="button" data-topic="realty">
               Обсудить задачу
@@ -346,7 +309,7 @@
               <span class="service-card__num">04</span>
             </div>
             <h3 class="service-card__title">Семейные споры</h3>
-            <p class="service-card__text">Помогаю разойтись без публичных скандалов, справедливо разделить имущество и договориться об алиментах и участии в воспитании детей.</p>
+            <p class="service-card__text">Помогаем разойтись без публичных скандалов, справедливо разделить имущество и договориться об алиментах и участии в воспитании детей.</p>
             <ul class="service-card__tags">
               <li>Раздел имущества</li>
               <li>Алименты</li>
@@ -364,7 +327,7 @@
               <span class="service-card__num">05</span>
             </div>
             <h3 class="service-card__title">Наследство</h3>
-            <p class="service-card__text">Оформляю наследство, восстанавливаю пропущенные сроки и оспариваю завещания. Ищу решение, которое устроит всех наследников без долгих войн.</p>
+            <p class="service-card__text">Оформляем наследство, восстанавливаем пропущенные сроки и оспариваем завещания. Ищем решение, которое устроит всех наследников без долгих споров.</p>
             <ul class="service-card__tags">
               <li>Оформление наследства</li>
               <li>Оспаривание завещания</li>
@@ -378,13 +341,13 @@
 
           <article class="service-card">
             <div class="service-card__top">
-              <span class="service-card__icon"><svg class="icon" aria-hidden="true"><use href="#icon-landmark"/></svg></span>
+              <span class="service-card__icon"><svg class="icon" aria-hidden="true"><use href="#icon-car"/></svg></span>
               <span class="service-card__num">06</span>
             </div>
-            <h3 class="service-card__title">Налоговые и административные споры</h3>
-            <p class="service-card__text">Сопровождаю проверки, обжалую решения госорганов и снижаю санкции. Готовлю жалобы и представляю интересы в вышестоящих органах и суде.</p>
+            <h3 class="service-card__title">Взыскание ущерба после ДТП и административные споры</h3>
+            <p class="service-card__text">Взыскиваем страховое возмещение у страховщиков и убытки с виновников ДТП. Оспариваем привлечение к ответственности за нарушение ПДД.</p>
             <ul class="service-card__tags">
-              <li>Налоговые проверки</li>
+              <li>Оспаривание ущерба</li>
               <li>Обжалование решений</li>
               <li>Административные дела</li>
             </ul>
@@ -396,7 +359,7 @@
         </div>
 
         <div class="services__foot reveal">
-          <p><strong>Не нашли свою ситуацию?</strong> Опишите её в двух словах — подскажу, с чего начать и стоит ли идти в суд.</p>
+          <p><strong>Не нашли свою ситуацию?</strong> Опишите её в двух словах — подскажем, с чего начать и стоит ли идти в суд.</p>
           <a href="#contact" class="btn btn--text">
             Получить бесплатную консультацию
             <span class="btn__round" aria-hidden="true"><svg class="icon"><use href="#icon-arrow"/></svg></span>
@@ -411,10 +374,7 @@
         <div class="section-head">
           <p class="section-tag section-tag--light reveal"><span>02</span><i aria-hidden="true"></i>Подход</p>
           <div class="section-head__row">
-            <h2 class="section-title reveal" id="approach-title">Не просто веду дело — <em>держу вас в курсе</em></h2>
-            <p class="section-lead reveal" style="--delay: 100ms">
-              Юрист должен снимать тревогу, а не создавать её. Поэтому мой процесс понятен с первого дня: вы знаете, что происходит, сколько это стоит и что будет дальше.
-            </p>
+            <h2 class="section-title reveal" id="approach-title">Работаем на <em>результат</em></h2>
           </div>
         </div>
 
@@ -430,17 +390,12 @@
             </svg>
             <span class="approach__quote-mark" aria-hidden="true">“</span>
             <blockquote class="approach__quote-text">
-              Хороший юрист не обещает лёгкой победы. Он честно оценивает риски и делает всё, чтобы выиграть.
+              Юрист — это не просто защитник прав, а архитектор справедливости, который строит мосты между законами и человеческими судьбами, создавая мир, в котором каждый голос слышен и важен.
             </blockquote>
             <div class="approach__author">
-              <span class="approach__signature">Дмитрий Рытиков</span>
-              <span class="approach__role">юрист, основатель практики</span>
+              <span class="approach__signature">Дмитрий Михайлович Рытиков</span>
+              <span class="approach__role">юрист, управляющий партнер</span>
             </div>
-            <ul class="approach__facts">
-              <li><svg class="icon" aria-hidden="true"><use href="#icon-check"/></svg>Высшее юридическое образование</li>
-              <li><svg class="icon" aria-hidden="true"><use href="#icon-check"/></svg>12+ лет судебной и корпоративной практики</li>
-              <li><svg class="icon" aria-hidden="true"><use href="#icon-check"/></svg>Личное ведение каждого дела</li>
-            </ul>
           </aside>
 
           <ol class="principles">
@@ -448,7 +403,7 @@
               <span class="principle__num">01</span>
               <div class="principle__body">
                 <h3>Сначала — ясность</h3>
-                <p>Разбираю документы и говорю прямо: какие есть риски, перспективы и альтернативы. Без запугивания, сложных терминов и обещаний лёгкой победы.</p>
+                <p>Разбираем документы и говорим прямо: какие есть риски, перспективы и альтернативы. Без запугивания, сложных терминов и обещаний лёгкой победы.</p>
               </div>
             </li>
             <li class="principle reveal" style="--delay: 70ms">
@@ -468,8 +423,8 @@
             <li class="principle reveal" style="--delay: 210ms">
               <span class="principle__num">04</span>
               <div class="principle__body">
-                <h3>Вы на связи с юристом</h3>
-                <p>Веду дело лично, отвечаю в мессенджерах и объясняю происходящее человеческим языком. Даже если вы далеки от юриспруденции.</p>
+                <h3>Вы на связи с командой</h3>
+                <p>Ведём дело командой, отвечаем в мессенджерах и объясняем происходящее человеческим языком. Даже если вы далеки от юриспруденции.</p>
               </div>
             </li>
           </ol>
@@ -485,7 +440,7 @@
           <div class="section-head__row">
             <h2 class="section-title reveal" id="cases-title">Дела, где <em>результат</em> измерим</h2>
             <p class="section-lead reveal" style="--delay: 100ms">
-              За каждой цифрой — конкретная ситуация, документы и месяцы работы. Вот несколько дел, которыми я особенно горжусь.
+              За каждой цифрой — конкретная ситуация, документы и месяцы работы. Вот несколько дел, которыми мы особенно гордимся.
             </p>
           </div>
         </div>
@@ -556,12 +511,12 @@
             <p class="section-tag reveal"><span>04</span><i aria-hidden="true"></i>Вопросы</p>
             <h2 class="section-title reveal" id="faq-title">Спрашивают <em>чаще всего</em></h2>
             <p class="section-lead reveal" style="--delay: 100ms">
-              Собрал ответы на вопросы, которые обычно задают до начала работы. Если вашего здесь нет — напишите, отвечу лично.
+              Собрали ответы на вопросы, которые обычно задают до начала работы. Если вашего здесь нет — напишите, ответим лично.
             </p>
             <div class="faq__help reveal" style="--delay: 160ms">
               <h3>Не нашли свой вопрос?</h3>
-              <p>Напишите в Telegram или оставьте заявку — подскажу, как действовать в вашей ситуации.</p>
-              <a href="https://t.me/rytikov_law" target="_blank" rel="noopener" class="text-link">
+              <p>Напишите в Telegram или оставьте заявку — подскажем, как действовать в вашей ситуации.</p>
+              <a href="https://t.me/lcpravotvorets" target="_blank" rel="noopener" class="text-link">
                 Написать в Telegram
                 <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg>
               </a>
@@ -578,7 +533,7 @@
               </h3>
               <div class="faq-item__panel" id="faq-panel-1" role="region" aria-labelledby="faq-trigger-1">
                 <div class="faq-item__inner">
-                  <p>Первая встреча или видеозвонок до 30 минут — бесплатно. Мы разберём ситуацию, и я скажу, есть ли перспективы и с чего начать. Если решаем работать дальше, стоимость и объём работ фиксируем в договоре.</p>
+                  <p>Первая встреча или видеозвонок до 30 минут — бесплатно. Мы разберём ситуацию и скажем, есть ли перспективы и с чего начать. Если решаем работать дальше, стоимость и объём работ фиксируем в договоре.</p>
                 </div>
               </div>
             </div>
@@ -592,7 +547,7 @@
               </h3>
               <div class="faq-item__panel" id="faq-panel-2" role="region" aria-labelledby="faq-trigger-2">
                 <div class="faq-item__inner">
-                  <p>После анализа документов я называю фиксированную стоимость этапа или дела целиком. Для крупных проектов возможна почасовая оплата. Все суммы, этапы и объём работ заранее прописаны в договоре — без скрытых доплат.</p>
+                  <p>После анализа документов мы называем фиксированную стоимость этапа или дела целиком. Для крупных проектов возможна почасовая оплата. Все суммы, этапы и объём работ заранее прописаны в договоре — без скрытых доплат.</p>
                 </div>
               </div>
             </div>
@@ -600,13 +555,13 @@
             <div class="faq-item">
               <h3 class="faq-item__heading">
                 <button class="faq-item__trigger" type="button" aria-expanded="false" aria-controls="faq-panel-3" id="faq-trigger-3">
-                  <span>Вы работаете только в Москве?</span>
+                  <span>Вы работаете только очно?</span>
                   <span class="faq-item__icon" aria-hidden="true"></span>
                 </button>
               </h3>
               <div class="faq-item__panel" id="faq-panel-3" role="region" aria-labelledby="faq-trigger-3">
                 <div class="faq-item__inner">
-                  <p>Нет. Встречи в Москве возможны по предварительной записи, а онлайн я работаю с клиентами по всей России. Документы подписываем через ЭДО или курьером, в суды хожу сам либо привлекаю проверенных коллег в регионе.</p>
+                  <p>Нет. Очные встречи возможны по предварительной записи, а онлайн мы работаем с клиентами по всей России. Документы подписываем через ЭДО или курьером, в суды ходим сами либо привлекаем проверенных коллег в регионе.</p>
                 </div>
               </div>
             </div>
@@ -620,7 +575,7 @@
               </h3>
               <div class="faq-item__panel" id="faq-panel-4" role="region" aria-labelledby="faq-trigger-4">
                 <div class="faq-item__inner">
-                  <p>Честный прогноз — да, гарантию победы — нет. Обещать исход суда непрофессионально: решение принимает суд. Я оцениваю риски и перспективы, предлагаю несколько сценариев и делаю всё, чтобы выбранный сценарий сработал.</p>
+                  <p>Честный прогноз — да, гарантию победы — нет. Обещать исход суда непрофессионально: решение принимает суд. Мы оцениваем риски и перспективы, предлагаем несколько сценариев и делаем всё, чтобы выбранный сценарий сработал.</p>
                 </div>
               </div>
             </div>
@@ -634,7 +589,7 @@
               </h3>
               <div class="faq-item__panel" id="faq-panel-5" role="region" aria-labelledby="faq-trigger-5">
                 <div class="faq-item__inner">
-                  <p>Зависит от категории дела и суда: от 2–3 месяцев по простым спорам до года и более в сложных многоэпизодных делах. После знакомства с материалами назову реалистичный срок именно по вашему делу.</p>
+                  <p>Зависит от категории дела и суда: от 2–3 месяцев по простым спорам до года и более в сложных многоэпизодных делах. После знакомства с материалами назовём реалистичный срок именно по вашему делу.</p>
                 </div>
               </div>
             </div>
@@ -666,7 +621,7 @@
             <p class="section-tag section-tag--light reveal"><span>05</span><i aria-hidden="true"></i>Контакты</p>
             <h2 class="section-title reveal" id="contact-title">Расскажите, что случилось. <em>Разберёмся.</em></h2>
             <p class="section-lead reveal" style="--delay: 100ms">
-              Опишите ситуацию в двух словах — я свяжусь с вами в течение рабочего дня, задам уточняющие вопросы и предложу следующий шаг. Первичная консультация — 30 минут бесплатно.
+              Опишите ситуацию в двух словах — мы свяжемся с вами в течение рабочего дня, зададим уточняющие вопросы и предложим следующий шаг. Первичная консультация — 30 минут бесплатно.
             </p>
 
             <ul class="contact-list reveal" style="--delay: 160ms">
@@ -674,35 +629,35 @@
                 <span class="contact-list__icon"><svg class="icon" aria-hidden="true"><use href="#icon-phone"/></svg></span>
                 <div class="contact-list__body">
                   <span class="contact-list__label">Телефон</span>
-                  <a class="contact-list__value" href="tel:+79991234567">+7 (999) 123-45-67</a>
+                  <a class="contact-list__value" href="tel:+79518229180">8 (951) 822-91-80</a>
                 </div>
               </li>
               <li class="contact-list__item">
                 <span class="contact-list__icon"><svg class="icon" aria-hidden="true"><use href="#icon-mail"/></svg></span>
                 <div class="contact-list__body">
                   <span class="contact-list__label">Email</span>
-                  <a class="contact-list__value" href="mailto:hello@rytikov.law">hello@rytikov.law</a>
+                  <a class="contact-list__value" href="mailto:pravo.rnd.ed@yandex.ru">pravo.rnd.ed@yandex.ru</a>
                 </div>
               </li>
               <li class="contact-list__item">
                 <span class="contact-list__icon"><svg class="icon" aria-hidden="true"><use href="#icon-send"/></svg></span>
                 <div class="contact-list__body">
                   <span class="contact-list__label">Telegram</span>
-                  <a class="contact-list__value" href="https://t.me/rytikov_law" target="_blank" rel="noopener">@rytikov_law <svg class="icon icon--sm" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
+                  <a class="contact-list__value" href="https://t.me/lcpravotvorets" target="_blank" rel="noopener">@lcpravotvorets <svg class="icon icon--sm" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
                 </div>
               </li>
               <li class="contact-list__item">
                 <span class="contact-list__icon"><svg class="icon" aria-hidden="true"><use href="#icon-pin"/></svg></span>
                 <div class="contact-list__body">
                   <span class="contact-list__label">Формат встреч</span>
-                  <span class="contact-list__value contact-list__value--plain">Москва — по записи · онлайн — вся Россия</span>
+                  <span class="contact-list__value contact-list__value--plain">очно и онлайн — по записи</span>
                 </div>
               </li>
               <li class="contact-list__item">
                 <span class="contact-list__icon"><svg class="icon" aria-hidden="true"><use href="#icon-clock"/></svg></span>
                 <div class="contact-list__body">
                   <span class="contact-list__label">График</span>
-                  <span class="contact-list__value contact-list__value--plain">Пн–Пт 09:00–19:00 (МСК) · Сб — по договорённости</span>
+                  <span class="contact-list__value contact-list__value--plain">Пн–Пт 09:00–19:00 (UTC+3) · Сб — по договорённости</span>
                 </div>
               </li>
             </ul>
@@ -712,13 +667,13 @@
             <div class="form-card__intro">
               <p class="form-card__eyebrow">Заявка на консультацию</p>
               <h3 class="form-card__title">Оставьте контакты</h3>
-              <p class="form-card__sub">Отвечу лично в течение рабочего дня. Это ни к чему не обязывает.</p>
+              <p class="form-card__sub">Ответим лично в течение рабочего дня. Это ни к чему не обязывает.</p>
             </div>
 
             <form class="form" id="lead-form" action="/api/contact" method="post" novalidate>
               <div class="form__alert" id="form-alert" role="alert" hidden>
                 <span id="form-alert-text">Не удалось отправить заявку.</span>
-                <span>Позвоните: <a href="tel:+79991234567">+7 (999) 123-45-67</a> или напишите <a href="mailto:hello@rytikov.law">hello@rytikov.law</a>.</span>
+                <span>Позвоните: <a href="tel:+79518229180">8 (951) 822-91-80</a> или напишите <a href="mailto:pravo.rnd.ed@yandex.ru">pravo.rnd.ed@yandex.ru</a>.</span>
               </div>
 
               <div class="form-grid">
@@ -730,8 +685,8 @@
 
                 <div class="field">
                   <label class="field__label" for="phone">Телефон <span class="field__req" aria-hidden="true">*</span></label>
-                  <input class="field__control" type="tel" id="phone" name="phone" placeholder="+7 (999) 123-45-67" autocomplete="tel" inputmode="tel" required maxlength="18" aria-describedby="phone-error">
-                  <p class="field__error" id="phone-error">Укажите телефон в формате +7 (999) 123-45-67.</p>
+                  <input class="field__control" type="tel" id="phone" name="phone" placeholder="+7 (951) 822-91-80" autocomplete="tel" inputmode="tel" required maxlength="18" aria-describedby="phone-error">
+                  <p class="field__error" id="phone-error">Укажите телефон в формате +7 (951) 822-91-80.</p>
                 </div>
 
                 <div class="field">
@@ -747,10 +702,10 @@
                       <option value="">Выберите направление</option>
                       <option value="arbitration">Арбитражный спор</option>
                       <option value="bankruptcy">Банкротство и защита бизнеса</option>
-                      <option value="realty">Недвижимость и сделки</option>
+                      <option value="realty">Договоры</option>
                       <option value="family">Семейный спор</option>
                       <option value="inheritance">Наследство</option>
-                      <option value="tax">Налоговый или административный спор</option>
+                      <option value="tax">Взыскание ущерба после ДТП и административные споры</option>
                       <option value="other">Другое</option>
                     </select>
                   </div>
@@ -770,7 +725,7 @@
                     <span class="checkbox__box" aria-hidden="true"></span>
                     <span class="checkbox__text">Соглашаюсь на обработку персональных данных в соответствии с <button type="button" class="text-link text-link--inline" data-open-privacy>политикой конфиденциальности</button>.</span>
                   </label>
-                  <p class="field__error" id="consent-error">Нужно согласие на обработку данных, чтобы я мог ответить.</p>
+                  <p class="field__error" id="consent-error">Нужно согласие на обработку данных, чтобы мы могли ответить.</p>
                 </div>
 
                 <div class="hp-field" aria-hidden="true">
@@ -797,10 +752,10 @@
                 <svg viewBox="0 0 24 24"><use href="#icon-check"/></svg>
               </div>
               <h3 class="form-success__title" id="form-success-title">Заявка принята</h3>
-              <p class="form-success__text" id="form-success-text">Спасибо, <strong id="success-name">друг</strong>! Я получил вашу заявку и свяжусь с вами в течение рабочего дня.</p>
-              <p class="form-success__hint" id="form-success-hint">Если вопрос срочный — позвоните: <a href="tel:+79991234567">+7 (999) 123-45-67</a></p>
+              <p class="form-success__text" id="form-success-text">Спасибо, <strong id="success-name">друг</strong>! Мы получили вашу заявку и свяжемся с вами в течение рабочего дня.</p>
+              <p class="form-success__hint" id="form-success-hint">Если вопрос срочный — позвоните: <a href="tel:+79518229180">8 (951) 822-91-80</a></p>
               <div class="form-success__actions">
-                <a class="btn btn--text" id="form-success-link" href="https://t.me/rytikov_law" target="_blank" rel="noopener">
+                <a class="btn btn--text" id="form-success-link" href="https://t.me/lcpravotvorets" target="_blank" rel="noopener">
                   <span id="form-success-link-label">Написать в Telegram</span>
                   <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg>
                 </a>
@@ -818,16 +773,19 @@
     <div class="container">
       <div class="footer__top">
         <div class="footer__brand">
-          <a class="logo logo--light" href="#top" aria-label="Дмитрий Рытиков — на главную">
+          <a class="logo logo--light" href="#top" aria-label="Правотворец — на главную">
             <span class="logo__mark" aria-hidden="true">
-              <svg viewBox="0 0 44 44"><use href="#icon-scales"/></svg>
+              <picture>
+                <source srcset="assets/images/pravotvorets-logo.webp" type="image/webp">
+                <img src="assets/images/pravotvorets-logo.jpeg" alt="" width="44" height="44">
+              </picture>
             </span>
             <span class="logo__text">
-              <span class="logo__name">Дмитрий Рытиков</span>
-              <span class="logo__sub">юридическая практика</span>
+              <span class="logo__name">Правотворец</span>
+              <span class="logo__sub">Юридический консалтинг</span>
             </span>
           </a>
-          <p>Помогаю бизнесу и людям защищать активы, деньги и интересы — в суде и за его пределами.</p>
+          <p>Помогаем бизнесу и людям защищать активы, деньги и интересы — в суде и за его пределами.</p>
         </div>
 
         <nav class="footer__col" aria-label="Навигация в подвале">
@@ -835,7 +793,7 @@
           <ul class="footer__links">
             <li><a href="#services">Услуги</a></li>
             <li><a href="#approach">Подход</a></li>
-            <li><a href="#cases">Кейсы</a></li>
+            <li><a href="#cases">Дела</a></li>
             <li><a href="#faq">Вопросы</a></li>
             <li><a href="#contact">Контакты</a></li>
           </ul>
@@ -844,16 +802,16 @@
         <div class="footer__col">
           <h2 class="footer__title">Связаться</h2>
           <ul class="footer__links">
-            <li><a href="tel:+79991234567">+7 (999) 123-45-67</a></li>
-            <li><a href="mailto:hello@rytikov.law">hello@rytikov.law</a></li>
-            <li><a href="https://t.me/rytikov_law" target="_blank" rel="noopener">Telegram: @rytikov_law</a></li>
+            <li><a href="tel:+79518229180">8 (951) 822-91-80</a></li>
+            <li><a href="mailto:pravo.rnd.ed@yandex.ru">pravo.rnd.ed@yandex.ru</a></li>
+            <li><a href="https://t.me/lcpravotvorets" target="_blank" rel="noopener">Telegram: @lcpravotvorets</a></li>
           </ul>
-          <p class="footer__hours">Пн–Пт 09:00–19:00 (МСК)<br>Москва и онлайн по всей России</p>
+          <p class="footer__hours">Пн–Пт 09:00–19:00 (UTC+3)<br>очно и онлайн — по записи</p>
         </div>
       </div>
 
       <div class="footer__bottom">
-        <p>© <span id="year">2026</span> Дмитрий Рытиков. Все права защищены.</p>
+        <p>© <span id="year">2026</span> Дмитрий Михайлович Рытиков. Все права защищены.</p>
         <p class="footer__disclaimer">Информация на сайте не является публичной офертой и не заменяет индивидуальную консультацию.</p>
         <div class="footer__bottom-links">
           <button type="button" class="footer__link-btn" data-open-privacy>Политика конфиденциальности</button>
@@ -876,17 +834,17 @@
         </button>
       </div>
       <div class="modal__body">
-        <p>Эта политика описывает, как обрабатываются персональные данные, которые вы оставляете на сайте юридической практики Дмитрия Рытикова (далее — «сайт»).</p>
+        <p>Эта политика описывает, как обрабатываются персональные данные, которые вы оставляете на сайте юридической практики Дмитрия Михайловича Рытикова (далее — «сайт»).</p>
         <h3>1. Какие данные собираются</h3>
         <p>Имя, номер телефона, адрес электронной почты (если вы его указали), тема обращения и текст сообщения, который вы добровольно оставляете в форме заявки.</p>
         <h3>2. Зачем они нужны</h3>
         <p>Только чтобы связаться с вами, ответить на обращение и при необходимости подготовить консультацию. Данные не используются для рассылок без вашего согласия.</p>
         <h3>3. Правовое основание</h3>
-        <p>Обработка осуществляется на основании вашего согласия, которое вы даёте, отмечая соответствующий пункт в форме. Согласие можно отозвать в любой момент, написав на <a href="mailto:hello@rytikov.law">hello@rytikov.law</a>.</p>
+        <p>Обработка осуществляется на основании вашего согласия, которое вы даёте, отмечая соответствующий пункт в форме. Согласие можно отозвать в любой момент, написав на <a href="mailto:pravo.rnd.ed@yandex.ru">pravo.rnd.ed@yandex.ru</a>.</p>
         <h3>4. Кому передаются данные</h3>
         <p>Данные не продаются и не передаются третьим лицам, за исключением случаев, прямо предусмотренных законодательством РФ.</p>
         <h3>5. Хранение и удаление</h3>
-        <p>Заявки хранятся не дольше, чем это нужно для обработки обращения и исполнения требований закона. Вы можете запросить удаление своих данных, написав на <a href="mailto:hello@rytikov.law">hello@rytikov.law</a>.</p>
+        <p>Заявки хранятся не дольше, чем это нужно для обработки обращения и исполнения требований закона. Вы можете запросить удаление своих данных, написав на <a href="mailto:pravo.rnd.ed@yandex.ru">pravo.rnd.ed@yandex.ru</a>.</p>
         <h3>6. Файлы cookie</h3>
         <p>Сайт не использует рекламные или аналитические cookie. Технические данные браузера могут обрабатываться хостингом в объёме, необходимом для работы сайта.</p>
       </div>

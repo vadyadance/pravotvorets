@@ -2,7 +2,7 @@
   "name": "rytikov-law",
   "version": "1.0.0",
   "private": true,
-  "description": "Одностраничный сайт юридической практики Дмитрия Рытикова",
+  "description": "Одностраничный сайт юридического консалтинга «Правотворец»",
   "type": "module",
   "scripts": {
     "start": "node server.mjs",

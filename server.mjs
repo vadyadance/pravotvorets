@@ -1,5 +1,5 @@
 /**
- * Мини-сервер для сайта юридической практики Дмитрия Рытикова.
+ * Мини-сервер для сайта юридического консалтинга «Правотворец».
  * Без внешних зависимостей: только встроенные модули Node.js (>= 18).
  *
  *   npm start        — запуск на http://127.0.0.1:4173
@@ -91,7 +91,7 @@ function sendNotFound(res, isApi = false) {
     sendJson(res, 404, { ok: false, error: 'Метод не найден.' });
     return;
   }
-  const body = '<!doctype html><html lang="ru"><meta charset="utf-8"><title>404 — страница не найдена</title><body style="font-family:Georgia,serif;background:#f2ede4;color:#14231d;padding:48px"><h1>404</h1><p>Страница не найдена. <a href="/" style="color:#7d5a28">На главную</a></p></body></html>';
+  const body = '<!doctype html><html lang="ru"><meta charset="utf-8"><title>404 — страница не найдена</title><body style="font-family:Georgia,serif;background:#f2ede4;color:#13273f;padding:48px"><h1>404</h1><p>Страница не найдена. <a href="/" style="color:#7d5a28">На главную</a></p></body></html>';
   res.writeHead(404, {
     ...SECURITY_HEADERS,
     'Content-Type': 'text/html; charset=utf-8',
@@ -258,7 +258,7 @@ function validateLead(body) {
 
   const phoneRaw = cleanText(body.phone);
   const phone = normalizePhone(phoneRaw);
-  if (!phone) return { error: 'Укажите корректный номер телефона в формате +7 (999) 123-45-67.' };
+  if (!phone) return { error: 'Укажите корректный номер телефона в формате +7 (951) 822-91-80.' };
 
   const email = cleanText(body.email);
   if (email) {
@@ -388,7 +388,7 @@ const server = createServer(async (req, res) => {
 
 server.listen(PORT, HOST, () => {
   const displayHost = HOST === '0.0.0.0' || HOST === '::' ? 'localhost' : HOST;
-  console.log(`Сайт «Дмитрий Рытиков» запущен: http://${displayHost}:${PORT}`);
+  console.log(`Сайт «Правотворец» запущен: http://${displayHost}:${PORT}`);
   console.log(`Заявки сохраняются в: ${LEADS_FILE}`);
   console.log('Остановить сервер: Ctrl+C');
 });

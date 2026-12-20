@@ -12,10 +12,10 @@ const leadsFile = join(root, 'data', 'leads.jsonl');
 const TOPIC_LABELS = {
   arbitration: 'Арбитражный спор',
   bankruptcy: 'Банкротство и защита бизнеса',
-  realty: 'Недвижимость и сделки',
+  realty: 'Договоры',
   family: 'Семейный спор',
   inheritance: 'Наследство',
-  tax: 'Налоговый или административный спор',
+  tax: 'Взыскание ущерба после ДТП и административные споры',
   other: 'Другое',
 };
 

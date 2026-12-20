@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Дмитрий Рытиков — юридическая практика
+   Правотворец — юридический консалтинг
    Интерфейсная логика: меню, анимации, FAQ, форма, модальное окно.
    ========================================================================== */
 (() => {
@@ -325,7 +325,7 @@
     const contactMailLink = $('.contact-list a[href^="mailto:"]');
     const contactEmail = contactMailLink
       ? contactMailLink.getAttribute('href').replace(/^mailto:/i, '').split('?')[0]
-      : 'hello@rytikov.law';
+      : 'pravo.rnd.ed@yandex.ru';
 
     const digitsOnly = (value) => value.replace(/\D/g, '');
 
@@ -343,11 +343,11 @@
         case 'name':
           return value.length < 2 ? 'Пожалуйста, укажите имя (минимум 2 символа).' : '';
         case 'phone':
-          return isPhoneValid(value) ? '' : 'Укажите телефон в формате +7 (999) 123-45-67.';
+          return isPhoneValid(value) ? '' : 'Укажите телефон в формате +7 (951) 822-91-80.';
         case 'email':
           return isEmailValid(value) ? '' : 'Проверьте адрес электронной почты.';
         case 'consent':
-          return control.checked ? '' : 'Нужно согласие на обработку данных, чтобы я мог ответить.';
+          return control.checked ? '' : 'Нужно согласие на обработку данных, чтобы мы могли ответить.';
         default:
           return '';
       }
@@ -435,7 +435,7 @@
         payload.email ? `Email: ${payload.email}` : '',
         `Тема: ${topicLabel}`,
         payload.message ? `\nОписание ситуации:\n${payload.message}` : '',
-        '\n—\nОтправлено с сайта юридической практики Дмитрия Рытикова',
+        '\n—\nОтправлено с сайта юридической практики Дмитрия Михайловича Рытикова',
       ].filter(Boolean);
 
       return `mailto:${contactEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.join('\n'))}`;
@@ -447,14 +447,14 @@
       if (mode === 'sent') {
         if (successTitle) successTitle.textContent = 'Заявка принята';
         if (successText) {
-          successText.textContent = `Спасибо, ${cleanName || 'друг'}! Я получил вашу заявку и свяжусь с вами в течение рабочего дня.`;
+          successText.textContent = `Спасибо, ${cleanName || 'друг'}! Мы получили вашу заявку и свяжемся с вами в течение рабочего дня.`;
         }
         if (successHint) {
-          successHint.innerHTML = 'Если вопрос срочный — позвоните: <a href="tel:+79991234567">+7 (999) 123-45-67</a>';
+          successHint.innerHTML = 'Если вопрос срочный — позвоните: <a href="tel:+79518229180">8 (951) 822-91-80</a>';
         }
         if (successLink) {
           successLink.className = 'btn btn--text';
-          successLink.href = 'https://t.me/rytikov_law';
+          successLink.href = 'https://t.me/lcpravotvorets';
           successLink.target = '_blank';
           successLink.rel = 'noopener';
         }
@@ -465,7 +465,7 @@
           successText.textContent = `${cleanName || 'Друг'}, заявка готова. Нажмите «Открыть письмо и отправить» — почтовая программа откроется с уже заполненным письмом, останется нажать «Отправить».`;
         }
         if (successHint) {
-          successHint.innerHTML = 'Письмо не открылось? Напишите в <a href="https://t.me/rytikov_law" target="_blank" rel="noopener">Telegram @rytikov_law</a> или позвоните: <a href="tel:+79991234567">+7 (999) 123-45-67</a>.';
+          successHint.innerHTML = 'Письмо не открылось? Напишите в <a href="https://t.me/lcpravotvorets" target="_blank" rel="noopener">Telegram @lcpravotvorets</a> или позвоните: <a href="tel:+79518229180">8 (951) 822-91-80</a>.';
         }
         if (successLink) {
           successLink.className = 'btn btn--primary';
@@ -616,11 +616,11 @@
       setLoading(false);
 
       if (response.status === 429) {
-        showAlert('Слишком много заявок подряд. Попробуйте через несколько минут или свяжитесь со мной напрямую.');
+        showAlert('Слишком много заявок подряд. Попробуйте через несколько минут или свяжитесь с нами напрямую.');
       } else if (data && typeof data.error === 'string' && data.error) {
         showAlert(data.error);
       } else {
-        showAlert('Не удалось отправить заявку. Попробуйте ещё раз или свяжитесь со мной напрямую.');
+        showAlert('Не удалось отправить заявку. Попробуйте ещё раз или свяжитесь с нами напрямую.');
       }
     });
 
