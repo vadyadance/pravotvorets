@@ -135,6 +135,92 @@
     counters.forEach((el) => counterObserver.observe(el));
   }
 
+  /* Плавное движение рук у логотипа на первом экране --------------------- */
+  const heroLogo = $('.hero__logo');
+  const heroLogoImg = $('#hero-logo-img');
+  const heroLogoCanvas = $('#hero-logo-canvas');
+  const heroLogoCtx = heroLogoCanvas ? heroLogoCanvas.getContext('2d') : null;
+
+  if (heroLogo && heroLogoImg && heroLogoCanvas && heroLogoCtx && !reduceMotion) {
+    const SIZE = 512;
+    const STRIP = 2;
+    const AMPLITUDE = 10;
+    const CYCLE_MS = 4200;
+    const RAMP = 70;
+
+    // Вес плавно растёт от плеча к кисти, чтобы руки двигались без разрыва у подмышек.
+    const armWeight = (x) => {
+      let t = 0;
+      if (x < 200) t = (200 - x) / RAMP;
+      else if (x > 312) t = (x - 312) / RAMP;
+      t = Math.min(1, Math.max(0, t));
+      return t * t * (3 - 2 * t);
+    };
+
+    const drawHeroLogo = (time) => {
+      const phase = (time % CYCLE_MS) / CYCLE_MS;
+      const lift = 0.5 - 0.5 * Math.cos(phase * Math.PI * 2);
+
+      heroLogoCtx.clearRect(0, 0, SIZE, SIZE);
+      for (let x = 0; x < SIZE; x += STRIP) {
+        const weight = armWeight(x + STRIP / 2);
+        const offsetY = weight > 0.001 ? -AMPLITUDE * lift * weight : 0;
+        heroLogoCtx.drawImage(heroLogoImg, x, 0, STRIP, SIZE, x, offsetY, STRIP, SIZE);
+      }
+    };
+
+    let started = false;
+    let inView = true;
+    let rafId = 0;
+
+    const tick = (now) => {
+      drawHeroLogo(now);
+      rafId = inView && !document.hidden ? requestAnimationFrame(tick) : 0;
+    };
+
+    const ensureRunning = () => {
+      if (started && inView && !document.hidden && !rafId) {
+        rafId = requestAnimationFrame(tick);
+      }
+    };
+
+    const startHeroLogo = () => {
+      if (started || !heroLogoImg.naturalWidth) return;
+      heroLogoCtx.imageSmoothingEnabled = true;
+      drawHeroLogo(performance.now());
+      heroLogoCanvas.hidden = false;
+      heroLogoImg.hidden = true;
+      started = true;
+      ensureRunning();
+    };
+
+    if (heroLogoImg.complete && heroLogoImg.naturalWidth > 0) {
+      startHeroLogo();
+    } else {
+      heroLogoImg.addEventListener('load', startHeroLogo, { once: true });
+    }
+
+    document.addEventListener('visibilitychange', ensureRunning);
+
+    if ('IntersectionObserver' in window) {
+      const logoObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            inView = entry.isIntersecting;
+            if (inView) {
+              ensureRunning();
+            } else if (rafId) {
+              cancelAnimationFrame(rafId);
+              rafId = 0;
+            }
+          });
+        },
+        { threshold: 0 }
+      );
+      logoObserver.observe(heroLogo);
+    }
+  }
+
   /* Подсветка активного пункта меню -------------------------------------- */
   const navLinks = $$('.header__link');
   const navSections = navLinks

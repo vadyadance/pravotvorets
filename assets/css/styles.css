@@ -868,7 +868,8 @@ textarea {
   filter: drop-shadow(0 24px 36px rgba(13, 27, 46, 0.16));
 }
 
-.hero__logo img {
+.hero__logo img,
+.hero__logo canvas {
   position: absolute;
   inset: 0;
   display: block;
@@ -877,38 +878,8 @@ textarea {
   object-fit: contain;
 }
 
-.hero__logo-arm {
-  will-change: transform;
-}
-
-.hero__logo-arm--left {
-  transform-origin: 39.0625% 25.3906%;
-  animation: arm-raise-left 4s ease-in-out infinite;
-}
-
-.hero__logo-arm--right {
-  transform-origin: 60.9375% 25.3906%;
-  animation: arm-raise-right 4s ease-in-out infinite;
-}
-
-@keyframes arm-raise-left {
-  0%,
-  100% {
-    transform: rotate(0deg);
-  }
-  50% {
-    transform: rotate(5deg);
-  }
-}
-
-@keyframes arm-raise-right {
-  0%,
-  100% {
-    transform: rotate(0deg);
-  }
-  50% {
-    transform: rotate(-5deg);
-  }
+.hero__logo-canvas {
+  pointer-events: none;
 }
 
 .hero__panel {
